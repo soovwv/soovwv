@@ -4,7 +4,7 @@ Security researcher; vulnerability research & coordinated disclosure
 <br/>(web apps, API authorization, embedded / OT)
 
 ##### 🌱 Advisories → [github.com/soovwv/cve](https://github.com/soovwv/cve)
-
+##### 🐛 Bugs → [github.com/soovwv/bugs](https://github.com/soovwv/bugs)
 ##### 🌱 whoami → [svwvs.com](https://svwvs.com/) 🌱
 <br />
 <a href="https://github.com/devxb/gitanimals">
