@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [tree.mjs, catalog.mjs, .github/workflows/tree.yml]
+    paths: [.github/workflows/tree.yml]
 permissions:
   contents: write # to push the image to the output branch
 concurrency:
@@ -15,22 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Draw the tree
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          PLANTED: "2026-12-23T12:57:00Z" # change this to plant a new tree
-        run: node tree.mjs "$GITHUB_REPOSITORY_OWNER" tree.svg
-      - name: Publish to the output branch
-        env:
-          GIT_AUTHOR_NAME: github-actions[bot]
-          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
-          GIT_COMMITTER_NAME: github-actions[bot]
-          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
-        # A single parentless commit, so daily images never pile up in the history.
-        run: |
-          set -euo pipefail
-          blob=$(git hash-object -w tree.svg)
-          tree=$(printf '100644 blob %s\ttree.svg\n' "$blob" | git mktree)
-          commit=$(git commit-tree "$tree" -m "Update tree")
-          git push --force origin "$commit:refs/heads/output"
+      - uses: soovwv/oh-my-tree@v1
+        with:
+          every: "142"
+          planted: "2026-12-23T12:57:00Z" # remove to plant a new tree every year
+          branch: output
