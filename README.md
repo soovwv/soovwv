@@ -10,6 +10,8 @@ Security researcher; vulnerability research & coordinated disclosure
 <a href="https://github.com/devxb/gitanimals">
   <img src="https://render.gitanimals.org/farms/soovwv"/>
 </a>
+<br />
+<img src="https://raw.githubusercontent.com/soovwv/soovwv/output/tree.svg" width="600" alt="My Christmas tree, decorated by commits"/>
 
    
 <!---
