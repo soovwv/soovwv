@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [tree.mjs, .github/workflows/tree.yml]
+    paths: [tree.mjs, catalog.mjs, .github/workflows/tree.yml]
 permissions:
   contents: write # to push the image to the output branch
 concurrency:
@@ -19,6 +19,7 @@ jobs:
       - name: Draw the tree
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          PLANTED: "2026-12-23T12:57:00Z" # change this to plant a new tree
         run: node tree.mjs "$GITHUB_REPOSITORY_OWNER" tree.svg
       - name: Publish to the output branch
         env:
