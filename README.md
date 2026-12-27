@@ -5,7 +5,7 @@ Security researcher; vulnerability research & coordinated disclosure
 
 ##### 🌱 Advisories → [github.com/soovwv/cve](https://github.com/soovwv/cve)
 ##### 🐛 Bugs → [github.com/soovwv/bugs](https://github.com/soovwv/bugs)
-##### 🌱 whoami → [svwvs.com](https://svwvs.com/) 🌱
+##### 🐅 whoami → [svwvs.com](https://svwvs.com/) 🌱
 <br />
 <a href="https://github.com/devxb/gitanimals">
   <img src="https://render.gitanimals.org/farms/soovwv"/>
